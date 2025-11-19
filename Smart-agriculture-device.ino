@@ -10,10 +10,10 @@
 #include <LiquidCrystal_I2C.h>
 
 // ---------- Wi-Fi & ThingSpeak ----------
-const char* ssid = "Realme11";
-const char* password = "1234567890";
-String apiKey = "J1RY581H99P1MA3S";
-const int channelID = 3153946;
+const char* ssid = "Realme";
+const char* password = "12345670";
+String apiKey = "J1RY581H99P1M3S";
+const int channelID = 3153846;
 
 // ---------- LCD ----------
 LiquidCrystal_I2C lcd(0x3F, 16, 2);
